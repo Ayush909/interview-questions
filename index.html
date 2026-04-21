@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gather Questions</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <div class="sidebar-header">Companies</div>
+      <ul id="company-list"></ul>
+    </aside>
+    <main id="main">
+      <div id="company-header" class="hidden"></div>
+      <div id="search-bar" class="hidden">
+        <input type="text" id="search-input" placeholder="Search questions…" autocomplete="off">
+      </div>
+      <div id="rounds"></div>
+      <div id="notes-section" class="hidden"></div>
+      <div id="empty-state">← Select a company</div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

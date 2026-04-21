@@ -1,0 +1,390 @@
+{
+  "slug": "meesho",
+  "name": "Meesho",
+  "glassdoorUrl": "https://www.glassdoor.com/Overview/Working-at-Meesho-EI_IE2818667.11,17.htm",
+  "lastUpdated": "2026-04-22",
+  "sources": [
+    { "title": "Meesho Interview Questions — Glassdoor", "url": "https://www.glassdoor.com/Interview/Meesho-Interview-Questions-E1503776.htm" },
+    { "title": "SDE Interview Experience at Meesho — Medium (Frontend)", "url": "https://medium.com/frontend-interviews/sde-interview-experience-at-meesho-5725f9ddc236" },
+    { "title": "SDE Interview Experience with Meesho — Medium (D Mahamood Sameer)", "url": "https://mahamoodsameer.medium.com/sde-interview-experience-with-meesho-fd279752f15b" },
+    { "title": "SDE II — Meesho Interview Experience — Medium (Kumar)", "url": "https://medium.com/@techrecruiter/sde-ii-meesho-interview-experience-c1041ef345c1" },
+    { "title": "Meesho Interview Experience for SDE-I 2025 — GeeksforGeeks", "url": "https://www.geeksforgeeks.org/interview-experiences/meesho-interview-experience-for-sde-i-2025/" },
+    { "title": "Meesho SDE-1 Open Campus Interview Experience 2025 — GeeksforGeeks", "url": "https://www.geeksforgeeks.org/interview-experiences/meesho-sde-1-open-campus-interview-experience-2025/" },
+    { "title": "Meesho Interview Experience — GeeksforGeeks", "url": "https://www.geeksforgeeks.org/meesho-interview-experience/" },
+    { "title": "Meesho Interview Questions & Experiences 2026 — CodingKaro", "url": "https://www.codingkaro.in/jobs-internships/leetcode-interview-experience/Meesho" },
+    { "title": "Meesho Interview Questions with Real Candidate Experiences — PlacementPreparation", "url": "https://www.placementpreparation.io/blog/meesho-interview-questions-and-experience/" }
+  ],
+  "rounds": [
+    {
+      "name": "Online Assessment (DSA)",
+      "questions": [
+        {
+          "text": "3 coding problems (medium-to-hard difficulty) on HackerRank/similar platform — e.g., Chocolate Distribution Problem, Longest Increasing Subsequence (LIS), Graph Colouring",
+          "role": "SDE1",
+          "tags": ["dsa", "arrays", "graphs", "dynamic-programming"],
+          "notes": "Specific problems vary by cohort; difficulty consistently reported as medium-hard. 50+50+100 pts distribution reported in 2025 open campus."
+        },
+        {
+          "text": "Rearrange a linked list so that all odd-numbered nodes come first followed by even-numbered nodes",
+          "role": "SDE2",
+          "tags": ["linked-list", "dsa"]
+        },
+        {
+          "text": "Merge Intervals — merge a list of overlapping intervals",
+          "role": "SDE2",
+          "tags": ["arrays", "sorting", "dsa"]
+        },
+        {
+          "text": "Implement an optimal route decision for delivering goods from multiple warehouses (Dijkstra's algorithm with a priority queue)",
+          "role": "SDE2",
+          "tags": ["graphs", "shortest-path", "dsa"]
+        },
+        {
+          "text": "Find the maximum number of nodes between two nodes at the same level in a binary tree",
+          "role": "SDE2",
+          "tags": ["trees", "bfs", "dsa"]
+        },
+        {
+          "text": "Minimum time to form K connected components (hard)",
+          "role": "SDE2",
+          "tags": ["graphs", "dsa"],
+          "notes": "Reported as hard difficulty; single source (CodingKaro aggregator)."
+        },
+        {
+          "text": "Subsequence Modulo Query (hard)",
+          "role": "SDE2",
+          "tags": ["dynamic-programming", "math", "dsa"],
+          "notes": "Single source (CodingKaro aggregator); low-confidence question."
+        },
+        {
+          "text": "Bipartite Graph — medium-level problem requiring verification of bipartiteness",
+          "role": "SDE1",
+          "tags": ["graphs", "bfs", "dsa"]
+        }
+      ]
+    },
+    {
+      "name": "DSA / Problem Solving",
+      "questions": [
+        {
+          "text": "Pair of nodes in a Binary Search Tree whose sum equals a given value",
+          "role": "SDE1",
+          "tags": ["trees", "bst", "two-pointers", "dsa"]
+        },
+        {
+          "text": "Find the Kth node from the end of a linked list",
+          "role": "SDE1",
+          "tags": ["linked-list", "two-pointers", "dsa"]
+        },
+        {
+          "text": "Add two numbers represented by linked lists without reversing them (using a stack)",
+          "role": "SDE1",
+          "tags": ["linked-list", "stack", "dsa"]
+        },
+        {
+          "text": "LCS (Longest Common Subsequence) variation problem",
+          "role": "SDE1/SDE2",
+          "tags": ["dynamic-programming", "strings", "dsa"]
+        },
+        {
+          "text": "Explain BFS vs DFS with practical use cases",
+          "role": "SDE1",
+          "tags": ["graphs", "bfs", "dfs", "dsa"]
+        }
+      ]
+    },
+    {
+      "name": "JavaScript / Machine Coding (Frontend)",
+      "questions": [
+        {
+          "text": "Explain hoisting with examples using var, let, and const",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "hoisting", "scope"]
+        },
+        {
+          "text": "Given `const a = {}; const b = a; b.value = 1;` — what does logging a and b produce? Explain object references.",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "references", "objects"]
+        },
+        {
+          "text": "What are deep copy techniques in JavaScript? Compare JSON.parse(JSON.stringify(obj)) vs structuredClone()",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "deep-copy", "objects"]
+        },
+        {
+          "text": "Explain variable scope differences between var, let, and const",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "scope", "closures"]
+        },
+        {
+          "text": "Explain closures with a practical example",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "closures"]
+        },
+        {
+          "text": "Write a higher-order function that implements memoization",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "higher-order-functions", "memoization"]
+        },
+        {
+          "text": "Flatten a nested array using the reduce method",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "arrays", "reduce"]
+        },
+        {
+          "text": "Build a dynamic form in React that allows users to add and remove fields dynamically, using useState and useEffect for state management and validation",
+          "role": "SDE2",
+          "tags": ["react", "hooks", "state-management", "forms"]
+        },
+        {
+          "text": "Explain Redux lifecycle, React component lifecycle, parent-to-child and child-to-parent communication in React",
+          "role": "SDE1/SDE2",
+          "tags": ["react", "redux", "lifecycle"]
+        },
+        {
+          "text": "What is the difference between import and require in JavaScript/Node?",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "modules", "nodejs"]
+        },
+        {
+          "text": "How would you implement file upload in React?",
+          "role": "SDE1/SDE2",
+          "tags": ["react", "file-upload", "browser-apis"]
+        },
+        {
+          "text": "Explain the JavaScript event loop",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "event-loop", "async"]
+        },
+        {
+          "text": "What is CORS and how does it work?",
+          "role": "SDE1/SDE2",
+          "tags": ["javascript", "cors", "web-security", "networking"]
+        },
+        {
+          "text": "What are PWA (Progressive Web Apps) and AMP? How do they differ?",
+          "role": "SDE2",
+          "tags": ["pwa", "amp", "performance", "web-platform"]
+        }
+      ]
+    },
+    {
+      "name": "Low-Level Design (LLD)",
+      "questions": [
+        {
+          "text": "Design a Parking Lot system — implement using OOP concepts (classes, inheritance, SOLID principles)",
+          "role": "SDE1/SDE2",
+          "tags": ["lld", "oop", "design-patterns"]
+        },
+        {
+          "text": "Design a social media platform with: create/delete posts, follow/unfollow users, retrieve feed (up to 10 posts) — implement 5 functions (2 bonus)",
+          "role": "SDE1/SDE2",
+          "tags": ["lld", "oop", "social-media"]
+        },
+        {
+          "text": "Design and implement Splitwise — support equal, exact, and percentage-based expense splitting",
+          "role": "SDE2",
+          "tags": ["lld", "oop", "design-patterns"]
+        },
+        {
+          "text": "Design and code a Car Pooling System — focus on class design, module organization, and code cleanliness",
+          "role": "SDE1",
+          "tags": ["lld", "oop", "machine-coding"]
+        },
+        {
+          "text": "Build an Inventory Management System with reservation and expiry logic in 60-90 minutes",
+          "role": "SDE2",
+          "tags": ["lld", "oop", "e-commerce", "machine-coding"]
+        },
+        {
+          "text": "Design a Snake and Ladders game and implement a system to run batch jobs",
+          "role": "SDE2",
+          "tags": ["lld", "oop", "machine-coding", "batch-processing"]
+        },
+        {
+          "text": "Implement a Singleton class in Java/language of choice",
+          "role": "SDE1",
+          "tags": ["oop", "design-patterns", "singleton"]
+        }
+      ]
+    },
+    {
+      "name": "System Design / HLD",
+      "questions": [
+        {
+          "text": "Design a scalable URL shortening service (like Bitly) — cover database design and caching strategies (Redis vs Memcached)",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "caching", "database-design", "redis"]
+        },
+        {
+          "text": "Design a NewsFeed System at scale",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "social-media", "feed-ranking"]
+        },
+        {
+          "text": "Design a Ride Sharing / Cab Booking System",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "geospatial", "real-time"]
+        },
+        {
+          "text": "Design a Notification Service",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "messaging", "scalability"]
+        },
+        {
+          "text": "Design an e-commerce platform to handle a Mega Sale event at scale",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "scalability", "e-commerce", "high-availability"]
+        },
+        {
+          "text": "Design a cloud-based file sync system",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "distributed-systems", "file-storage"]
+        },
+        {
+          "text": "Design a Dayparting System for advertisements",
+          "role": "SDE2/SDE3",
+          "tags": ["system-design", "ad-tech", "scheduling"],
+          "notes": "Single source (CodingKaro aggregator); low-confidence question."
+        },
+        {
+          "text": "What are microservices and why are they important? When would you use them over a monolith?",
+          "role": "SDE1/SDE2",
+          "tags": ["system-design", "microservices", "architecture"]
+        },
+        {
+          "text": "Explain the CAP theorem in distributed systems",
+          "role": "SDE1/SDE2",
+          "tags": ["system-design", "distributed-systems", "cap-theorem"]
+        },
+        {
+          "text": "What is load balancing and how does it work in an e-commerce context?",
+          "role": "SDE1/SDE2",
+          "tags": ["system-design", "load-balancing", "scalability"]
+        },
+        {
+          "text": "What is the role of message queues in large-scale applications?",
+          "role": "SDE1/SDE2",
+          "tags": ["system-design", "message-queues", "async"]
+        },
+        {
+          "text": "What is caching and how would Meesho benefit from it? Discuss strategies.",
+          "role": "SDE1/SDE2",
+          "tags": ["system-design", "caching", "performance"]
+        }
+      ]
+    },
+    {
+      "name": "OS / Database Fundamentals",
+      "questions": [
+        {
+          "text": "What are ACID properties in databases?",
+          "role": "SDE1/SDE2",
+          "tags": ["databases", "transactions", "acid"]
+        },
+        {
+          "text": "What is the difference between SQL and NoSQL databases? When would you choose one over the other?",
+          "role": "SDE1/SDE2",
+          "tags": ["databases", "sql", "nosql"]
+        },
+        {
+          "text": "What are indexes in databases and why are they used?",
+          "role": "SDE1/SDE2",
+          "tags": ["databases", "indexing", "performance"]
+        },
+        {
+          "text": "Explain mutex and semaphores — how do they differ?",
+          "role": "SDE1/SDE2",
+          "tags": ["operating-systems", "concurrency", "synchronization"]
+        },
+        {
+          "text": "What is the difference between StringBuilder and StringBuffer vs String in Java?",
+          "role": "SDE1",
+          "tags": ["java", "strings", "concurrency"]
+        },
+        {
+          "text": "Explain Java Garbage Collection mechanisms and types",
+          "role": "SDE2",
+          "tags": ["java", "memory-management", "garbage-collection"]
+        },
+        {
+          "text": "Explain Java Streams vs Parallel Streams and their internal mechanics",
+          "role": "SDE2",
+          "tags": ["java", "streams", "concurrency", "performance"]
+        },
+        {
+          "text": "What are DynamoDB's internal indexing strategies? (medium difficulty)",
+          "role": "SDE2",
+          "tags": ["databases", "dynamodb", "nosql", "indexing"],
+          "notes": "Single source (CodingKaro aggregator); low-confidence question."
+        },
+        {
+          "text": "What is the difference between synchronous and asynchronous communication?",
+          "role": "SDE1/SDE2",
+          "tags": ["networking", "async", "concurrency"]
+        },
+        {
+          "text": "What is a CDN and why is it used? How does it reduce latency?",
+          "role": "SDE1/SDE2",
+          "tags": ["networking", "cdn", "performance"]
+        },
+        {
+          "text": "What are the differences between Array and Linked List?",
+          "role": "SDE1",
+          "tags": ["data-structures", "arrays", "linked-list"]
+        },
+        {
+          "text": "Explain dynamic programming with an example",
+          "role": "SDE1",
+          "tags": ["dynamic-programming", "dsa"]
+        }
+      ]
+    },
+    {
+      "name": "Behavioral / Hiring Manager",
+      "questions": [
+        {
+          "text": "Tell me about a time you worked on a challenging project in a team",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "teamwork"]
+        },
+        {
+          "text": "How do you handle disagreements with colleagues?",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "conflict-resolution"]
+        },
+        {
+          "text": "Describe a situation where you adapted quickly to changes",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "adaptability"]
+        },
+        {
+          "text": "How do you prioritize tasks when working on multiple projects under tight deadlines?",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "prioritization", "time-management"]
+        },
+        {
+          "text": "Give an example of when you took ownership of a problem",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "ownership"]
+        },
+        {
+          "text": "Tell me about an incident where you felt low / demotivated and how you overcame it",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "resilience"]
+        },
+        {
+          "text": "How do you ensure clear communication with cross-functional teams?",
+          "role": "SDE2/SDE3",
+          "tags": ["behavioral", "communication", "cross-functional"]
+        },
+        {
+          "text": "What motivates you to work at Meesho?",
+          "role": "SDE1/SDE2",
+          "tags": ["behavioral", "motivation", "culture-fit"]
+        }
+      ]
+    }
+  ],
+  "notes": "Loop shape: OA (3 DSA problems, medium-hard) → DSA/Coding round (1–2 problems, 90 min) → LLD/Machine Coding round (60–90 min) → System Design (SDE2+) → Hiring Manager/Behavioral round. SDE1 typically 3–4 rounds; SDE2 typically 4–5 rounds.\nDifficulty: Glassdoor reports 2.25/5 average. OA is medium-hard; LLD emphasizes SOLID principles and OOP over patterns; HLD expected from SDE2 onwards.\nPositive experience rate: ~23% on Glassdoor (low — process perceived as lengthy).\nFrontend-specific track: Meesho has a dedicated SDE frontend loop with separate JS fundamentals and React rounds. Deep JS (closures, event loop, hoisting) and React internals (lifecycle, Redux) are heavily tested.\nJava questions (GC, Streams, StringBuilder) appear primarily for backend SDE roles — sourced from a single aggregator (CodingKaro); treat with moderate confidence.\nSome system design questions (Dayparting System, Insurance Aggregator) sourced only from CodingKaro aggregator — low-confidence, flagged in individual question notes.\nLLD round assessed on: SOLID principles, code extensibility, use of design patterns (but interviewers prefer OOP correctness over pattern overuse)."
+}

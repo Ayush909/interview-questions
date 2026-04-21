@@ -1,0 +1,101 @@
+{
+  "slug": "quince",
+  "name": "Quince",
+  "glassdoorUrl": "https://www.glassdoor.com/Overview/Working-at-Quince-EI_IE4754297.11,17.htm",
+  "lastUpdated": "2026-04-22",
+  "sources": [
+    { "title": "Quince Interview Questions (E4754297) — Glassdoor", "url": "https://www.glassdoor.com/Interview/Quince-Interview-Questions-E4754297.htm" },
+    { "title": "Quince SDE-3 Interview Questions — Glassdoor", "url": "https://www.glassdoor.com/Interview/Quince-Software-Development-Engineer-SDE-3-Interview-Questions-EI_IE4754297.0,6_KO7,42.htm" },
+    { "title": "Quince SDE2 Backend — Glassdoor", "url": "https://www.glassdoor.com/Interview/Quince-SDE2-Backend-Interview-Questions-EI_IE4754297.0,6_KO7,19.htm" },
+    { "title": "Quince SDE2 Frontend — LeetCode", "url": "https://leetcode.com/discuss/interview-experience/4803729/Quince-or-SDE2-(Frontend)-or-Interview-Experience-India-or-Offer/" },
+    { "title": "Quince SDE3 Backend — LeetCode", "url": "https://leetcode.com/discuss/interview-experience/4967899/Quince-or-SDE3-(Backend)-or-Interview-Experience-India-or-Rejected/" },
+    { "title": "Machine Coding: TTL system — LeetCode", "url": "https://leetcode.com/discuss/interview-question/5021906/Machine-Coding:-Quince:-Design-a-system-that-holds-elements-with-TTL-defined-in-the-system/" },
+    { "title": "Quince SDE-3 Frontend (45 LPA) — Medium", "url": "https://medium.com/frontend-army/my-quince-frontend-engineer-interview-experience-45-lpa-sde-3-frontend-6f8a7c88dfdc" },
+    { "title": "Quince SDE-3 — EngineBogie", "url": "https://enginebogie.com/interview/experience/quince-software-development-engineer-3/158" },
+    { "title": "Quince LLD practice — MockGym", "url": "https://mockgym.com/lld/quince" },
+    { "title": "Quince LLD practice — CodeZym", "url": "https://www.codezym.com/lld/quince" },
+    { "title": "Quince Interviews — Nodeflair", "url": "https://nodeflair.com/companies/quince/interviews" }
+  ],
+  "rounds": [
+    {
+      "name": "Recruiter / HR Screen",
+      "questions": [
+        { "text": "Intro, current role, and background walkthrough", "tags": ["hr"] },
+        { "text": "Compensation expectations discussion", "tags": ["hr"] },
+        { "text": "Notice period and availability", "tags": ["hr"] }
+      ]
+    },
+    {
+      "name": "DSA / Problem Solving (60 min)",
+      "questions": [
+        { "text": "Trapping Rain Water", "role": "SDE2/SDE3", "tags": ["array", "two-pointers"] },
+        { "text": "Asteroid Collision", "role": "SDE2/SDE3", "tags": ["stack"] },
+        { "text": "3Sum and variants", "role": "SDE2/SDE3", "tags": ["array", "two-pointers"] },
+        { "text": "Modified Binary Search", "role": "SDE2/SDE3", "tags": ["binary-search"] },
+        { "text": "Search in a Sorted 2D Matrix", "role": "SDE2/SDE3", "tags": ["binary-search", "matrix"] },
+        { "text": "Top K Frequent Words", "role": "SDE2/SDE3", "tags": ["heap", "hash-map"] },
+        { "text": "String and dynamic programming problems (general)", "role": "SDE2/SDE3", "tags": ["strings", "dp"] }
+      ]
+    },
+    {
+      "name": "JavaScript / Machine Coding (Frontend SDE2/SDE3)",
+      "questions": [
+        { "text": "Implement curry / currying questions", "role": "SDE2/SDE3 Frontend", "tags": ["js", "functional"] },
+        { "text": "Flatten a nested array (iterative and recursive)", "role": "SDE2/SDE3 Frontend", "tags": ["js", "array"] },
+        { "text": "Explain call, bind, apply — then implement polyfills", "role": "SDE2/SDE3 Frontend", "tags": ["js", "prototypes"] },
+        { "text": "Event loop output-based questions", "role": "SDE2/SDE3 Frontend", "tags": ["js", "async"] },
+        { "text": "Implement Promise polyfill (Promise.all, Promise.race etc.)", "role": "SDE2/SDE3 Frontend", "tags": ["js", "async", "promises"] },
+        { "text": "mapLimit — limit concurrent async calls using callbacks, with caching", "role": "SDE2/SDE3 Frontend", "tags": ["js", "async", "concurrency"] },
+        { "text": "Design a search bar with keyword match highlighting, then optimize for performance (debounce, virtualization)", "role": "SDE2/SDE3 Frontend", "tags": ["js", "react", "performance"] },
+        { "text": "Fetch from an API and render the data in a table using React", "role": "SDE2/SDE3 Frontend", "tags": ["react", "api"] },
+        { "text": "Render millions of rows in React — approach and implementation (windowing / virtualization)", "role": "SDE2/SDE3 Frontend", "tags": ["react", "performance", "virtual-scroll"] }
+      ]
+    },
+    {
+      "name": "Frontend Bar Raiser (Performance & Internals)",
+      "questions": [
+        { "text": "How to improve website performance metrics overall?", "role": "SDE3 Frontend", "tags": ["performance", "web-vitals"] },
+        { "text": "CLS (Cumulative Layout Shift) — causes and fixes", "role": "SDE3 Frontend", "tags": ["performance", "web-vitals"] },
+        { "text": "FCP (First Contentful Paint) — how to improve", "role": "SDE3 Frontend", "tags": ["performance", "web-vitals"] },
+        { "text": "LCP (Largest Contentful Paint) — how to improve", "role": "SDE3 Frontend", "tags": ["performance", "web-vitals"] }
+      ]
+    },
+    {
+      "name": "Low-Level Design (LLD)",
+      "questions": [
+        { "text": "Design Chess — OOP, piece movement, board representation", "role": "SDE2/SDE3", "tags": ["lld", "oop"] },
+        { "text": "Design Google Docs + sharing/permissions system", "role": "SDE2/SDE3", "tags": ["lld", "oop"] },
+        { "text": "Meeting Hall Scheduler", "role": "SDE2/SDE3", "tags": ["lld", "scheduling"] },
+        { "text": "BookMyShow", "role": "SDE2/SDE3", "tags": ["lld", "booking"] },
+        { "text": "Hotel Booking system", "role": "SDE2/SDE3", "tags": ["lld", "booking"] },
+        { "text": "Flight Booking system", "role": "SDE2/SDE3", "tags": ["lld", "booking"] },
+        { "text": "Coupon Management system", "role": "SDE2/SDE3", "tags": ["lld", "oop"] },
+        { "text": "Snake and Ladder game", "role": "SDE2/SDE3", "tags": ["lld", "oop", "game"] },
+        { "text": "Rate Limiter", "role": "SDE2/SDE3", "tags": ["lld", "distributed-systems"] },
+        { "text": "Online Book Store", "role": "SDE2/SDE3", "tags": ["lld", "e-commerce"] },
+        { "text": "Parking Lot", "role": "SDE2/SDE3", "tags": ["lld", "oop"] },
+        { "text": "Machine coding: Design a system that holds elements with TTL (time-to-live expiry)", "role": "SDE2/SDE3", "tags": ["lld", "ttl", "cache"] }
+      ]
+    },
+    {
+      "name": "System Design / HLD",
+      "questions": [
+        { "text": "Design Splitwise", "role": "SDE2/SDE3", "tags": ["system-design"] },
+        { "text": "Design RedBus", "role": "SDE2/SDE3", "tags": ["system-design", "booking"] },
+        { "text": "MySQL index types — deep dive (B-tree, hash, full-text, covering indexes)", "role": "SDE2/SDE3 Backend", "tags": ["databases", "mysql"] },
+        { "text": "API design grilling (REST principles, versioning, pagination)", "role": "SDE2/SDE3", "tags": ["api-design"] }
+      ]
+    },
+    {
+      "name": "Behavioral / Hiring Manager",
+      "questions": [
+        { "text": "Project deep-dive: walk through a complex system you built end-to-end", "role": "SDE2/SDE3", "tags": ["behavioral"] },
+        { "text": "Ownership and trade-off stories", "role": "SDE2/SDE3", "tags": ["behavioral"] },
+        { "text": "Performance / scale war story from a past role", "role": "SDE2/SDE3", "tags": ["behavioral"] },
+        { "text": "Why Quince?", "role": "SDE2/SDE3", "tags": ["behavioral"] },
+        { "text": "Culture fit and team collaboration questions", "role": "SDE2/SDE3", "tags": ["behavioral"] }
+      ]
+    }
+  ],
+  "notes": "Interview loop shape (reported): Recruiter → DSA (60m) → LLD → HLD/System Design → Hiring Manager\nBackend variants add multithreading + Java design patterns; 2 system design rounds common for SDE3.\nAvg loop: ~14 days | Avg difficulty: ~3.1/5 | 36% positive experience rate.\nTwo Glassdoor pages exist: E4754297 (primary, linked above) and E777705 — some reports mix both."
+}

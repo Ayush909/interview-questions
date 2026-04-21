@@ -1,0 +1,120 @@
+{
+  "slug": "swiggy",
+  "name": "Swiggy",
+  "glassdoorUrl": "https://www.glassdoor.com/Overview/Working-at-Swiggy-EI_IE952680.11,17.htm",
+  "lastUpdated": "2026-04-22",
+  "sources": [
+    { "title": "Swiggy Frontend Developer Interview Questions — Glassdoor", "url": "https://www.glassdoor.com/Interview/Swiggy-Frontend-Developer-Interview-Questions-EI_IE952680.0,6_KO7,25.htm" },
+    { "title": "Swiggy React Native Developer Interview Questions — Glassdoor", "url": "https://www.glassdoor.com/Interview/Swiggy-React-Native-Developer-Interview-Questions-EI_IE952680.0,6_KO7,29.htm" },
+    { "title": "Swiggy SDE-1 Interview Questions — Glassdoor", "url": "https://www.glassdoor.com/Interview/Swiggy-SDE-1-Interview-Questions-EI_IE952680.0,6_KO7,12.htm" },
+    { "title": "Swiggy SDE II Frontend Experience — Medium (Kartik Joshi)", "url": "https://medium.com/@karthik.joshi103/swiggy-sde-ii-frontend-interview-experience-8037fef98034" },
+    { "title": "Swiggy Frontend SDE2 Experience — FrontendGeek", "url": "https://www.frontendgeek.com/interview-experience/swiggy-frontend-interview-experience-sde2-selected---91907c61-d66b-4c3d-9c1a-6f2faec0c722" },
+    { "title": "Swiggy Interview Experience — FrontendLead Discuss", "url": "https://discuss.frontendlead.com/t/swiggy-interview-experience/1835" },
+    { "title": "Swiggy SDE-II iOS Experience — Medium (Rishabh Sharma)", "url": "https://medium.com/@rishixcode/interview-experience-for-sde-ii-ios-at-swiggy-d95a3c244f56" },
+    { "title": "Swiggy SDE-2 Android Experience — Medium (Himanshu Verma)", "url": "https://medium.com/@himv1998/swiggy-sde-2-inteview-experience-android-7906956a924a" },
+    { "title": "Swiggy SDE-2 Backend Experience — Medium (Anant)", "url": "https://bitsofanant.medium.com/my-sde-2-interview-experience-at-swiggy-4fc2447789c8" },
+    { "title": "Swiggy Interview Experience Set 3 (SDE-2) — GeeksforGeeks", "url": "https://www.geeksforgeeks.org/swiggy-interview-experience-set-3-sde-2/" },
+    { "title": "Swiggy Interview Experiences 2026 — CodingKaro", "url": "https://www.codingkaro.in/jobs-internships/leetcode-interview-experience/Swiggy" }
+  ],
+  "rounds": [
+    {
+      "name": "Online Assessment (OA)",
+      "questions": [
+        { "text": "Implement a polyfill for Promise.race()", "role": "SDE2 Frontend", "tags": ["js", "async", "promises"] },
+        { "text": "Fix performance bugs and implement search + sorting on a list using memoization (React)", "role": "SDE2 Frontend", "tags": ["react", "performance", "memoization"] },
+        { "text": "Implement an infinite scroll component in React with data fetching and error handling", "role": "SDE2 Frontend", "tags": ["react", "async", "ux"] },
+        { "text": "Create a debounced search functionality", "role": "SDE2 Frontend", "tags": ["js", "debounce", "performance"] },
+        { "text": "Design a responsive grid layout with CSS Grid / Flexbox", "role": "SDE1/SDE2 Frontend", "tags": ["css", "layout"] },
+        { "text": "OTP Input Component — build from scratch in React", "role": "SDE1/SDE2 Frontend", "tags": ["react", "machine-coding"] },
+        { "text": "File Explorer in React (HackerRank format)", "role": "SDE1 Frontend", "tags": ["react", "machine-coding", "trees"] },
+        { "text": "Form input validations for a credit card payment page in vanilla JS", "role": "SDE1 Frontend", "tags": ["js", "forms", "validation"] },
+        { "text": "JS and React MCQs covering hoisting, closures, hooks, and component behaviour", "role": "SDE1/SDE2 Frontend", "tags": ["js", "react", "mcq"] }
+      ]
+    },
+    {
+      "name": "DSA / Problem Solving",
+      "questions": [
+        { "text": "Find the intersection point of two linked lists", "role": "SDE1/SDE2", "tags": ["linked-list", "two-pointers"] },
+        { "text": "Implement Fibonacci with tail recursion", "role": "SDE1/SDE2", "tags": ["recursion", "dp"] },
+        { "text": "Count frequency of all numbers in a sorted array in better than O(n)", "role": "SDE1/SDE2", "tags": ["array", "binary-search"] },
+        { "text": "Longest palindromic substring", "role": "SDE1/SDE2", "tags": ["strings", "dp"] },
+        { "text": "Subarray with a given target average", "role": "SDE2", "tags": ["array", "sliding-window"] },
+        { "text": "Two Pointer and Sliding Window problems", "role": "SDE1/SDE2", "tags": ["array", "two-pointers", "sliding-window"] },
+        { "text": "Longest Increasing Subsequence (LIS) variants", "role": "SDE1/SDE2", "tags": ["dp"] },
+        { "text": "0/1 Knapsack", "role": "SDE1/SDE2", "tags": ["dp"] },
+        { "text": "Number of Islands", "role": "SDE1/SDE2", "tags": ["graph", "dfs", "bfs"] },
+        { "text": "Shortest Path in a Graph", "role": "SDE1/SDE2", "tags": ["graph", "dijkstra"] }
+      ]
+    },
+    {
+      "name": "JavaScript / React Technical Round",
+      "questions": [
+        { "text": "Implement a custom useDebounce hook from scratch", "role": "SDE2 Frontend", "tags": ["react", "hooks", "js"] },
+        { "text": "How do you optimise rendering for a list of 10,000+ items?", "role": "SDE1/SDE2 Frontend", "tags": ["react", "performance", "virtual-scroll"] },
+        { "text": "Build a real-time order tracker using WebSockets", "role": "SDE2 Frontend", "tags": ["js", "websockets", "real-time"] },
+        { "text": "Async programming in JS — event loop, microtasks, macrotasks, output-based questions", "role": "SDE1/SDE2 Frontend", "tags": ["js", "async", "event-loop"] },
+        { "text": "Closures — explain and practical usage", "role": "SDE1/SDE2 Frontend", "tags": ["js", "closures"] },
+        { "text": "Hoisting — var vs let vs const, output-based questions", "role": "SDE1/SDE2 Frontend", "tags": ["js", "hoisting"] },
+        { "text": "Prototype chain and inheritance", "role": "SDE1/SDE2 Frontend", "tags": ["js", "prototypes"] },
+        { "text": "JavaScript currying — implement and explain", "role": "SDE1/SDE2 Frontend", "tags": ["js", "functional"] },
+        { "text": "React component lifecycle and hooks (useEffect, useMemo, useCallback, useRef)", "role": "SDE1/SDE2 Frontend", "tags": ["react", "hooks"] },
+        { "text": "State management strategies — when to use Context, Redux, Zustand, or local state", "role": "SDE2 Frontend", "tags": ["react", "state-management"] }
+      ]
+    },
+    {
+      "name": "Machine Coding (Frontend)",
+      "questions": [
+        { "text": "Build a restaurant listing page with filtering and sorting; implement cart with real-time price updates; add error boundaries and loading states; make it mobile-responsive", "role": "SDE2 Frontend", "tags": ["react", "machine-coding", "ux"] },
+        { "text": "Build a circle/dot that follows the cursor movement (CodeSandbox)", "role": "SDE2 Frontend", "tags": ["react", "machine-coding", "dom"] },
+        { "text": "Design a calculator in React Native from scratch", "role": "SDE1/SDE2 React Native", "tags": ["react-native", "machine-coding"] },
+        { "text": "Take-home mini-project in React (3-day turnaround), followed by code review round", "role": "SDE1/SDE2 Frontend", "tags": ["react", "machine-coding", "code-review"] },
+        { "text": "Auto-suggestion / typeahead input component calling an API", "role": "SDE1/SDE2 Frontend", "tags": ["react", "api", "machine-coding"] },
+        { "text": "CRUD app — React frontend + Node backend", "role": "SDE1/SDE2", "tags": ["react", "node", "machine-coding"] }
+      ]
+    },
+    {
+      "name": "React Native / Mobile Round",
+      "questions": [
+        { "text": "React Native bridge — how does JS communicate with native code?", "role": "SDE1/SDE2 React Native", "tags": ["react-native", "architecture"] },
+        { "text": "New Architecture in React Native — JSI, Fabric renderer, TurboModules", "role": "SDE2 React Native", "tags": ["react-native", "architecture"] },
+        { "text": "Performance optimisation in React Native — FlatList vs ScrollView, memo, InteractionManager", "role": "SDE1/SDE2 React Native", "tags": ["react-native", "performance"] },
+        { "text": "Navigation patterns in React Native — React Navigation stack, tab, drawer, deep links", "role": "SDE1/SDE2 React Native", "tags": ["react-native", "navigation"] },
+        { "text": "Handling platform differences (iOS vs Android) in React Native", "role": "SDE1/SDE2 React Native", "tags": ["react-native", "ios", "android"] },
+        { "text": "State management in React Native apps — Redux Toolkit / Zustand + persistence", "role": "SDE1/SDE2 React Native", "tags": ["react-native", "state-management"] },
+        { "text": "iOS: Create a thread-safe singleton class (concurrent reads, serial writes with DispatchBarrier)", "role": "SDE2 iOS", "tags": ["ios", "swift", "concurrency"] },
+        { "text": "iOS: Explain retain cycles and resolution strategies", "role": "SDE1/SDE2 iOS", "tags": ["ios", "swift", "memory"] },
+        { "text": "iOS: ARC, weak vs unowned references — rules and appropriate use cases", "role": "SDE1/SDE2 iOS", "tags": ["ios", "swift", "memory"] },
+        { "text": "iOS: MVVM architecture with Combine / async-await in Swift", "role": "SDE2 iOS", "tags": ["ios", "swift", "architecture"] },
+        { "text": "iOS: SwiftUI property wrappers — @State, @Binding, @ObservedObject, @EnvironmentObject", "role": "SDE1/SDE2 iOS", "tags": ["ios", "swiftui"] },
+        { "text": "iOS: Communication patterns — Delegate, NotificationCenter, Combine", "role": "SDE1/SDE2 iOS", "tags": ["ios", "swift", "patterns"] },
+        { "text": "Android: ViewModel lifecycle and why it survives configuration changes", "role": "SDE1/SDE2 Android", "tags": ["android", "jetpack", "architecture"] },
+        { "text": "Android: @JvmStatic purpose and when to use Fragment newInstance()", "role": "SDE1/SDE2 Android", "tags": ["android", "kotlin"] },
+        { "text": "Android: suspend functions — purpose and internal mechanics (Continuation, coroutine state machine)", "role": "SDE2 Android", "tags": ["android", "kotlin", "coroutines"] },
+        { "text": "Android: Min SDK vs Target SDK — behaviour differences and API compatibility", "role": "SDE1/SDE2 Android", "tags": ["android", "sdk"] },
+        { "text": "Android: Dependency injection with Hilt — @InstallIn(SingletonComponent::class) and scoping", "role": "SDE2 Android", "tags": ["android", "hilt", "di"] }
+      ]
+    },
+    {
+      "name": "Frontend System Design",
+      "questions": [
+        { "text": "Design Swiggy's Restaurant Page frontend — component architecture, code splitting, state management, data fetching/caching, performance optimisation, error handling and fallback UI", "role": "SDE2 Frontend", "tags": ["frontend-system-design", "react", "performance"] },
+        { "text": "Design the 'Track My Order' screen — live status updates, API design, real-time updates via WebSocket/SSE, dynamic UI states, data models", "role": "SDE2 Frontend/iOS", "tags": ["frontend-system-design", "real-time", "websockets"] },
+        { "text": "Design a customer service chatbot for Swiggy (frontend architecture)", "role": "SDE2 Frontend", "tags": ["frontend-system-design", "chat", "real-time"] },
+        { "text": "Design a catalog system: Restaurants → Categories → Items → VariantGroups → Variants → AddOnGroups → AddOns with variant-dependent pricing. Discuss failure fallbacks.", "role": "SDE2", "tags": ["lld", "system-design", "catalog"] },
+        { "text": "Design Splitwise — addUser, splitExpense, showExpenses, showExpensesForUser", "role": "SDE2", "tags": ["lld", "system-design"] },
+        { "text": "Design a cab booking system (Uber/Ola)", "role": "SDE2", "tags": ["system-design", "hld"] }
+      ]
+    },
+    {
+      "name": "Behavioral / Hiring Manager",
+      "questions": [
+        { "text": "Walk through your most complex project end-to-end — technical decisions, trade-offs, ownership", "role": "SDE1/SDE2", "tags": ["behavioral"] },
+        { "text": "Tell me about a time you took ownership beyond your assigned scope", "role": "SDE1/SDE2", "tags": ["behavioral"] },
+        { "text": "How do you handle tight deadlines and competing priorities?", "role": "SDE1/SDE2", "tags": ["behavioral"] },
+        { "text": "Why Swiggy? What excites you about the product and scale?", "role": "SDE1/SDE2", "tags": ["behavioral"] },
+        { "text": "Long-term career goals and how this role fits", "role": "SDE1/SDE2", "tags": ["behavioral"] }
+      ]
+    }
+  ],
+  "notes": "Interview loop (Frontend SDE1/SDE2): OA (HackerRank/HackerEarth, 90 min) → JS/React Technical → Machine Coding (2 hr) → Frontend System Design → HM\nInterview loop (React Native/Mobile): OA → Technical (platform-specific) → Machine Coding → System Design → HM\niOS loop has an extra iOS Deep Dive round (2 × 45 min); Android loop had Machine Coding → Android Tech → System Design → Managerial.\nReact Native-specific Glassdoor page reports only 3 questions — low sample size; questions in the React Native / Mobile round are compiled from iOS/Android/RN reports.\nAvg difficulty: ~3.2/5 | ~49% positive experience rate | Avg loop: ~12 days.\nFrontend OA format: 2 JS + 1 React coding + MCQs (1.5 hr) or 5 HackerRank problems (2 DSA + 2 JS + 1 React machine coding)."
+}
