@@ -28,6 +28,16 @@ body {
 
 #app { display: flex; height: 100vh; overflow: hidden; }
 
+/* ── Mobile top bar (hidden on desktop) ── */
+#mobile-bar { display: none; }
+
+#sidebar-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 40;
+}
+
 /* ── Sidebar ── */
 #sidebar {
   width: var(--sidebar-w);
@@ -185,4 +195,90 @@ body {
   font-size: 15px;
   margin-top: 80px;
   text-align: center;
+}
+
+/* ── Tablet ── */
+@media (max-width: 900px) {
+  :root { --sidebar-w: 200px; }
+  #main { padding: 22px 24px; }
+}
+
+/* ── Mobile ── */
+@media (max-width: 720px) {
+  #app {
+    flex-direction: column;
+    height: 100vh;
+  }
+
+  #mobile-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 48px;
+    padding: 0 14px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+    z-index: 30;
+  }
+
+  #sidebar-toggle {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    padding: 0;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  #sidebar-toggle span {
+    display: block;
+    width: 16px;
+    height: 2px;
+    background: var(--text);
+    border-radius: 1px;
+  }
+
+  .mobile-title {
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--text);
+  }
+
+  #sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 78%;
+    max-width: 280px;
+    z-index: 50;
+    transform: translateX(-100%);
+    transition: transform 0.2s ease;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.08);
+  }
+  #sidebar.open { transform: translateX(0); }
+
+  #main {
+    flex: 1;
+    padding: 18px 16px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .header-top { flex-wrap: wrap; }
+  .header-top h1 { font-size: 18px; }
+
+  #search-bar { margin-bottom: 18px; }
+  #search-input { max-width: 100%; }
+
+  .round { margin-bottom: 24px; }
+  .round li { padding: 10px 12px; }
+  .q-text { min-width: 0; flex-basis: 100%; }
+
+  #empty-state { margin-top: 40px; font-size: 14px; }
 }
