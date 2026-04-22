@@ -40,6 +40,7 @@ function renderSidebar() {
 async function selectCompany(slug) {
   selectedSlug = slug;
   renderSidebar();
+  closeSidebar();
   let data;
   try {
     const r = await fetch(`${BASE}/companies/${slug}.json`);
@@ -115,9 +116,38 @@ function renderNotes(data) {
   }
 }
 
+function isMobile() {
+  return window.matchMedia('(max-width: 720px)').matches;
+}
+
+function openSidebar() {
+  document.getElementById('sidebar').classList.add('open');
+  document.getElementById('sidebar-backdrop').classList.remove('hidden');
+  document.getElementById('sidebar-toggle').setAttribute('aria-expanded', 'true');
+}
+
+function closeSidebar() {
+  document.getElementById('sidebar').classList.remove('open');
+  document.getElementById('sidebar-backdrop').classList.add('hidden');
+  document.getElementById('sidebar-toggle').setAttribute('aria-expanded', 'false');
+}
+
+function toggleSidebar() {
+  if (document.getElementById('sidebar').classList.contains('open')) {
+    closeSidebar();
+  } else {
+    openSidebar();
+  }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('search-input').addEventListener('input', e => {
     if (currentData) renderRounds(currentData, e.target.value);
+  });
+  document.getElementById('sidebar-toggle').addEventListener('click', toggleSidebar);
+  document.getElementById('sidebar-backdrop').addEventListener('click', closeSidebar);
+  window.addEventListener('resize', () => {
+    if (!isMobile()) closeSidebar();
   });
   init();
 });
